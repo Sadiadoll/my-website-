@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sadia Portfolio 💖</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffd6e0, #e0c3fc, #c2e9fb);
+}
+
+/* Navbar */
+nav {
+    background:  pink;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: #ff4d88;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Card Style */
+.card {
+    background:  pink;
+    padding: 20px;
+    margin: 15px auto;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Button */
+button {
+    background: #ff4d88;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+button:hover {
+    background: #ff1a66;
+}
+
+/* Skills bar */
+.skill {
+    background: #eee;
+    border-radius: 20px;
+    margin: 10px 0;
+}
+.skill-bar {
+    height: 10px;
+    border-radius: 20px;
+    background: #ff4d88;
+}
+
+/* Footer */
+footer {
+    background: pink;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h1>Hi, I'm Sadia shaikh 💖</h1>
+    <p>Web Developer | AI Student</p>
+    <button onclick="welcome()">Click Here ✨</button>
+</section>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me 👩‍💻</h2>
+        <p>I am a student of Iqra University, passionate about Web Development and Artificial Intelligence💖.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="card">
+        <h2>My Skills ⚡</h2>
+
+        <p>HTML</p>
+        <div class="skill"><div class="skill-bar" style="width:90%"></div></div>
+
+        <p>CSS</p>
+        <div class="skill"><div class="skill-bar" style="width:85%"></div></div>
+
+        <p>JavaScript</p>
+        <div class="skill"><div class="skill-bar" style="width:87%"></div></div>
+        <p>Python</p>
+        <div class="skill"><div class="skill-bar" style="width:95%"></div></div>
+
+
+
+    </div>
+</section>
+
+<section id="projects">
+    <div class="card">
+        <h2>Projects 💼</h2>
+        <p><b>OptiMind AI</b> – Smart decision-making system</p>
+        <p><b>Predictify</b> – AI future prediction tool</p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me 📞</h2>
+        <input type="text" placeholder="Your Name"><br><br>
+        <input type="email" placeholder="Your Email"><br><br>
+        <textarea placeholder="Your Message"></textarea><br><br>
+        <button onclick="sendMsg()">Send 💌</button>
+    </div>
+</section>
+
+<footer>
+    <p>Made with 💖 by Sadia</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+function welcome(){
+    alert("Welcome to my cute portfolio 💖");
+}
+
+function sendMsg(){
+    alert("Message sent successfully ✨");
+}
+
+/* jQuery smooth scroll */
+$("nav a").click(function(e){
+    e.preventDefault();
+    $("html, body").animate({
+        scrollTop: $($(this).attr("href")).offset().top
+    }, 800);
+});
+</script>
+
+</body>
+</html>
